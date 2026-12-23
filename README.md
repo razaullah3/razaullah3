@@ -1,7 +1,8 @@
-<h1 align="center">Hi, I'm Raza Ullah 👋</h1>
-<h3 align="center">Software Engineer · Python Automation · Web Scraping · Django</h3>
+<h1 align="center">Raza Ullah</h1>
+<h2 align="center">Software Engineer</h2>
+<h3 align="center">Python Automation</h3>
 
-I turn scattered web pages into clean, ready-to-use data, and repeated work into automation that runs on its own.
+<p align="center">I build software and automation that do the repeated work for you.<br>Also: web scraping, data cleaning and Django web apps.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-1f3b73?style=for-the-badge&logo=python&logoColor=white">
@@ -13,9 +14,9 @@ I turn scattered web pages into clean, ready-to-use data, and repeated work into
 </p>
 
 ## 🚀 What I do
-- **Web scraping:** products, prices, coupons, listings and public directories
-- **Data work:** cleaning, de-duplication, Excel and Power BI reports
-- **Web apps:** Django applications with roles, billing and reports
+- **Software engineering:** Django applications with roles, billing and reports
+- **Python automation:** scripts and pipelines that run on a schedule
+- **Web scraping and data:** products, prices, listings, cleaning and reports
 
 ## ⭐ Featured projects
 | Project | What it is |
