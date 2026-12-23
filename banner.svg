@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Raza Ullah, Software Engineer, Python Automation">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1730"/><stop offset="1" stop-color="#1f3b73"/></linearGradient>
+<linearGradient id="gold" x1="0" x2="1" y1="0" y2="0" gradientUnits="objectBoundingBox">
+<stop offset="0" stop-color="#d4af37"/><stop offset=".5" stop-color="#fff3c4"><animate attributeName="offset" values="0;1;0" dur="4s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#d4af37"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.name{fill:#fff;font-size:30px;font-weight:600;letter-spacing:4px;animation:up 1s ease-out both}
+.role{fill:url(#gold);font-size:52px;font-weight:800;animation:up 1s .3s ease-out both}
+.auto{fill:#cfe0ff;font-size:28px;font-weight:600;animation:up 1s .6s ease-out both}
+.r{fill:#9fb3d9;font-size:18px;opacity:0;animation:swap 12s infinite}
+.d{fill:#d4af37;opacity:.45;animation:float 7s ease-in-out infinite alternate}
+.line{stroke:#d4af37;stroke-width:3;stroke-dasharray:220;stroke-dashoffset:220;animation:draw 1.4s .9s ease-out forwards}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes swap{0%{opacity:0}4%,22%{opacity:1}26%,100%{opacity:0}}
+@keyframes float{to{transform:translate(26px,-30px)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<rect width="900" height="260" rx="18" fill="url(#bg)"/>
+<circle class="d" cx="80" cy="200" r="5"/><circle class="d" cx="160" cy="60" r="3" style="animation-delay:-2s"/><circle class="d" cx="760" cy="200" r="4" style="animation-delay:-4s"/><circle class="d" cx="820" cy="70" r="6" style="animation-delay:-1s"/><circle class="d" cx="240" cy="225" r="3" style="animation-delay:-3s"/><circle class="d" cx="660" cy="40" r="3" style="animation-delay:-5s"/>
+<text class="name" x="450" y="58">RAZA ULLAH</text>
+<text class="role" x="450" y="122">Software Engineer</text>
+<text class="auto" x="450" y="165">Python Automation</text>
+<path class="line" d="M340 188 H560"/>
+<text class="r" x="450" y="225">Django web applications</text>
+<text class="r" x="450" y="225" style="animation-delay:3s">Web scraping and data pipelines</text>
+<text class="r" x="450" y="225" style="animation-delay:6s">Data cleaning and reports</text>
+<text class="r" x="450" y="225" style="animation-delay:9s">Lead generation from public directories</text>
+</svg>
