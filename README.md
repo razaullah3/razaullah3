@@ -22,6 +22,11 @@
 |---|---|---|
 | [Multi-site logo extractor](https://github.com/razaullah3/multi-site-logo-extractor) | Collects logo links from many sites listed in a file | Python, Selenium |
 
+## 🎯 Lead generation
+| Work | What it is | Tools |
+|---|---|---|
+| Staff directory contact collection | Business contacts from public directories, cleaned, de-duplicated and delivered in Excel or CSV | Python, Scrapy |
+
 ## 🕷️ Web scraping
 | Project | What it is | Tools |
 |---|---|---|
