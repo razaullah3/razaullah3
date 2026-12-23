@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" width="100%" alt="Raza Ullah, Software Engineer, Python Automation"></p>
+<p align="center"><img src="cover.svg" width="100%" alt="Raza Ullah, Software Engineer, Python Automation"></p>
 
 <p align="center">I build software and automation that do the repeated work for you.</p>
 
